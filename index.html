@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Feinated">
+<meta property="og:description" content="Specialty coffee pop-ups.">
+<meta property="og:image" content="https://feinated.coffee/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feinated</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/img/logo.png">
+<link rel="stylesheet" href="/shared.css">
+</head>
+<body>
+
+<header id="top">
+  <a class="brand" href="#hero"><img src="/img/logo.png" alt="Feinated logo">Feinated</a>
+  <nav><a class="hide-s" href="#popups">Pop-ups</a><a class="hide-s" href="#pricing">Pricing</a><a href="/recs">Recs</a><a class="book" href="#pricing">Book us</a></nav>
+</header>
+
+<style>
+#hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#222}
+#hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%)}
+.hero-in{position:relative;z-index:1;padding-bottom:clamp(40px,8vh,96px);width:100%}
+#hero h1{font-size:clamp(40px,6.4vw,84px);max-width:12ch;margin-bottom:28px}
+</style>
+<section id="hero">
+  <img src="/img/crowd-2.jpg" alt="Feinated pop-up on the lawn at Cranbrook: a black canopy coffee bar, red camp chairs and a crowd">
+  <div class="wrap hero-in">
+    <h1>Everyone deserves good coffee.</h1>
+    <a class="btn" href="#pricing">Book a pop-up</a>
+  </div>
+</section>
+
+<style>
+#popups{padding-block:clamp(56px,8vw,112px)}
+.pop{margin-bottom:clamp(48px,7vw,96px)}
+.pop:last-child{margin-bottom:0}
+.ph{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.ph h3{font-size:clamp(24px,2.6vw,32px)}
+.ph span{color:var(--mute);font-size:15px}
+.ctrl{display:flex;gap:8px}
+.ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:#fff;font-size:20px;cursor:pointer}
+.ctrl button:hover{background:var(--ink);color:#fff}
+.reel{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,16px) 16px;scrollbar-width:thin}
+.reel img{flex:none;scroll-snap-align:start;height:clamp(300px,58vh,600px);width:auto;border-radius:6px;object-fit:cover}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.trio img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.trio img.w{grid-column:span 2;aspect-ratio:auto;height:100%}
+@media(max-width:600px){.trio{grid-template-columns:1fr 1fr}.trio img.w{grid-column:1/-1;aspect-ratio:3/2}}
+.mosaic{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:6px;aspect-ratio:4/3}
+.mosaic img.w{aspect-ratio:auto;grid-row:span 2}
+@media(max-width:700px){.mosaic{grid-template-columns:1fr 1fr}.mosaic img.w{grid-column:1/-1;grid-row:auto;aspect-ratio:3/2}}
+</style>
+<section id="popups">
+  <div class="wrap"><h2 class="t">Pop-ups</h2></div>
+
+  <div class="pop">
+    <div class="wrap ph"><div><h3>Cranbrook</h3></div>
+      <div class="ctrl"><button data-r="r1" data-d="-1" aria-label="Previous photo">&larr;</button><button data-r="r1" data-d="1" aria-label="Next photo">&rarr;</button></div></div>
+    <div class="reel" id="r1" tabindex="0" aria-label="Cranbrook pop-up photos"></div>
+  </div>
+
+  <div class="pop">
+    <div class="wrap ph"><div><h3>Peak Café</h3></div>
+      <div class="ctrl"><button data-r="r2" data-d="-1" aria-label="Previous photo">&larr;</button><button data-r="r2" data-d="1" aria-label="Next photo">&rarr;</button></div></div>
+    <div class="reel" id="r2" tabindex="0" aria-label="Peak Café pop-up photos"></div>
+  </div>
+
+  <div class="pop wrap">
+    <div class="ph"><div><h3>Plant Shop</h3></div></div>
+    <div class="trio">
+      <img class="w" src="/img/plant6.jpg" alt="People around a fire pit in red camp chairs at the Plant Shop pop-up at night" loading="lazy">
+      <img src="/img/plant7.jpg" alt="Guests with coffee inside Plant Shop" loading="lazy">
+      <img src="/img/plant5.jpg" alt="A chess game by candlelight at the Plant Shop pop-up" loading="lazy">
+      <img src="/img/plant1.jpg" alt="Potting plants under a blue canopy at the 2022 Plant Shop pop-up" loading="lazy">
+      <img src="/img/setup.jpg" alt="Red camp chairs and bamboo tables beside the coffee bar" loading="lazy">
+    </div>
+  </div>
+  <div class="pop wrap">
+    <div class="ph"><div><h3>More pop-ups</h3></div></div>
+    <div class="mosaic">
+      <img class="w" src="/img/woods.jpg" alt="A Feinated coffee bar in the woods with guests around a fire" loading="lazy">
+      <img src="/img/pour.jpg" alt="Pouring coffee into a Feinated cup outdoors" loading="lazy">
+      <img src="/img/bar.jpg" alt="Feinated barista at the espresso bar under a canopy" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<style>
+#menu{background:var(--cream)}
+#menu .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);padding-block:clamp(56px,8vw,112px);align-items:center}
+.board{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid #d8cfba}
+.cup{width:28px;height:34px;border:2px solid var(--ink);border-top:0;border-radius:0 0 5px 5px;position:relative;overflow:hidden;background:#fff}
+.cup i{position:absolute;inset:auto 0 0;background:#5b3a26}
+.cup i.milk{background:#e8d6b4}
+.row b{font-weight:500;font-size:19px;display:block}
+.row small{color:var(--mute);font-size:14px}
+#menu .pic{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#menu .pic img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+@media(max-width:760px){#menu .wrap{grid-template-columns:1fr}}
+</style>
+<section id="menu">
+  <div class="wrap">
+    <div>
+      <h2 class="t">Menu</h2>
+      <p class="sub">A sample. Every pop-up gets its own.</p>
+      <div class="board" id="board"></div>
+    </div>
+    <div class="pic">
+      <img src="/img/peak5.jpg" alt="Pouring over at the Peak Café bar outside" loading="lazy">
+      <img src="/img/cup.jpg" alt="A Feinated cup at the espresso bar" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<style>
+#pricing{background:var(--ink);color:#f4f1ea;padding-block:clamp(56px,8vw,112px)}
+#pricing h2{color:var(--cream)}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tier{background:#1d1d1d;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.tier img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tier div{padding:18px 18px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tier h3{font-size:22px;color:#fff}
+.tier b{font-weight:500;font-size:19px;color:var(--cream);white-space:nowrap}
+.tier p{margin:0;color:#c9c5bc;font-size:15px}
+.tier.custom{background:var(--cream);color:var(--ink)}
+.tier.custom h3,.tier.custom b{color:var(--ink)}
+.tier.custom p{color:#303030}
+.tier.custom div{justify-content:center}
+.note{color:#9a968e;font-size:14px;margin-top:18px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+@media(max-width:960px){.tiers{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tiers{grid-template-columns:1fr}}
+</style>
+<section id="pricing">
+  <div class="wrap">
+    <h2 class="t">Pricing</h2>
+    <div class="tiers" id="tiers"></div>
+    <p class="note">Final quote depends on the menu and how many people we serve.</p>
+    <div class="acts"><a class="btn" href="https://ig.me/m/feinated">Message us to book</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#hero"><img src="/img/logo.png" alt="">Feinated</a>
+    <span><a href="https://www.instagram.com/">@feinated</a> · <a href="/recs">Recs</a></span>
+  </div>
+</footer>
+
+<script>
+{
+const r1=['crowd.jpg','cup-green.jpg','lawn-dj.jpg','circle.jpg','dj.jpg','sip.jpg','chairs.jpg'];
+const r2=['river.jpg','peak3.jpg','table.jpg','peak2.jpg','peak4.jpg','peak7.jpg','peak8.jpg','peak6.jpg'];
+const alt={'crowd.jpg':'The bar and the lawn at Cranbrook','cup-green.jpg':'First sip','lawn-dj.jpg':'DJ on the lawn','circle.jpg':'Circle of red chairs','dj.jpg':'The DJ','sip.jpg':'Coffee outside','chairs.jpg':'Red chairs on the grass','peak3.jpg':'Barista with a mug on the grass','peak2.jpg':'The Peak Café crew under the tarp','peak4.jpg':'Pour-over setup outside','peak7.jpg':'Pour-overs at the table','peak1.jpg':'Under the tarp at Peak Café','peak8.jpg':'Chess in the park','peak6.jpg':'A red camp chair','river.jpg':'Peak Café on the riverbank','table.jpg':'Guests at the long table under the tarp'};
+const fill=(id,list)=>{document.getElementById(id).innerHTML=list.map(f=>`<img src="/img/${f}" alt="${alt[f]}" loading="lazy">`).join('')};
+fill('r1',r1);fill('r2',r2);
+const step=(id,d)=>{const el=document.getElementById(id);const w=el.firstElementChild.offsetWidth+10;el.scrollBy({left:d*w,behavior:'smooth'})};
+document.querySelectorAll('.ctrl button').forEach(b=>b.onclick=()=>step(b.dataset.r,+b.dataset.d));
+document.querySelectorAll('.reel').forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(el.id,1)}if(e.key==='ArrowLeft'){e.preventDefault();step(el.id,-1)}}));
+
+
+const menu=[['Espresso','Double shot',[[0,40,'']]],['Cappuccino','Espresso and steamed milk',[[0,30,''],[30,30,'milk']]],['Miel','Honey cinnamon latte',[[0,25,''],[25,45,'milk']]],['Banira','Vanilla latte',[[0,25,''],[25,45,'milk']]],['Drip','Batch or pour-over',[[0,80,'']]]];
+document.getElementById('board').innerHTML=menu.map(([n,d,f])=>`<div class="row"><div class="cup">${f.map(([b,h,c])=>`<i class="${c}" style="bottom:${b}%;height:${h}%"></i>`).join('')}</div><div><b>${n}</b><small>${d}</small></div></div>`).join('');
+
+const tiers=[['Cart','$2,000 to $5,000','Mobile coffee for markets, events and casual gatherings. Sets up anywhere.','peak4.jpg'],['Café','$3,000 to $5,000','Full café setup with seating and atmosphere for festivals, offices and public events.','setup.jpg'],['Activation','$5,000 to $10,000','Two baristas, branded signs and cups, and drinks made for your event.','bar.jpg']];
+document.getElementById('tiers').innerHTML=tiers.map(([n,p,d,i])=>`<div class="tier"><img src="/img/${i}" alt="" loading="lazy"><div><h3>${n}</h3><b>${p}</b><p>${d}</p></div></div>`).join('')+`<div class="tier custom"><div><h3>Custom</h3><b>Let's talk</b><p>Something else in mind? We'll build it around your space and guests.</p></div></div>`;
+const hd=document.getElementById('top');
+const on=()=>hd.classList.toggle('solid',scrollY>innerHeight*.6);
+addEventListener('scroll',on,{passive:true});on();
+}
+</script>
+</body>
+</html>
